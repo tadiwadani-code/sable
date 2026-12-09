@@ -1,0 +1,11 @@
+{
+  "name": "Surrey Poultry Management System",
+  "description": "A comprehensive farm management dashboard integrating IoT sensors (ESP32/Arduino) for environmental monitoring, ML for growth tracking, and AI-powered disease detection.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
